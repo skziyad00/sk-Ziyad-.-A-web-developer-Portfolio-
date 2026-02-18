@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login page</title>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap');
+
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    color: #fff;
+    overflow: hidden;
+    background: url('https://iili.io/f1yvimb.md.webp') no-repeat center center/cover;
+    transition: opacity 0.8s ease;
+  }
+
+  .login-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 360px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+    text-align: center;
+    animation: fadeIn 2s ease;
+    position: relative;
+    z-index: 1;
+    border: 1px solid rgba(59, 57, 57, 0.588);
+    transition: transform 0.8s, opacity 0.8s;
+  }
+
+  /* Fade-out animation class */
+  .fade-out {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    letter-spacing: 2px;
+  }
+
+  input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 12px;
+    background-image: linear-gradient(315deg, #6a11cb 0%, #2575fc 74%);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s;
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+  }
+
+  .error {
+    margin-top: 15px;
+    color: #ff6b6b;
+    font-size: 14px;
+    display: none;
+  }
+
+  .stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 0;
+    transition: opacity 0.8s ease;
+  }
+
+  .stars div {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    animation: blink 2s infinite ease-in-out;
+  }
+
+  @keyframes blink {
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  /* Fade entire page */
+  .page-fade {
+    opacity: 0;
+  }
+</style>
+</head>
+
+<body>
+
+  <!-- Transition Audio -->
+  <audio id="transitionAudio">
+    <source src="transition.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="stars"></div>
+
+  <div class="login-container">
+    <h2>Login</h2>
+
+    <input type="text" id="loginId" placeholder="Enter ID">
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button class="btn" onclick="login()">Login</button>
+
+    <div class="error" id="errorMsg">Invalid ID or Password</div>
+
+    <!-- Hidden link for navigation -->
+    <a href="mintro.html" id="nextPage" style="display:none;"></a>
+  </div>
+
+  <script>
+    const validId = "ziyad";
+    const validPassword = "2011";
+
+    // create stars
+    const starsContainer = document.querySelector('.stars');
+    for (let i = 0; i < 100; i++) {
+      const star = document.createElement('div');
+      star.style.top = Math.random() * 100 + '%';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.animationDelay = Math.random() * 2 + 's';
+      starsContainer.appendChild(star);
+    }
+
+    // login check with fade-out, audio, and page fade
+    function login() {
+      const id = document.getElementById("loginId").value;
+      const password = document.getElementById("password").value;
+
+      if (id === validId && password === validPassword) {
+        const container = document.querySelector('.login-container');
+        const body = document.body;
+        const stars = document.querySelector('.stars');
+
+        // Play transition audio
+        document.getElementById("transitionAudio").play();
+
+        // Fade out login box, stars, and body
+        container.classList.add('fade-out');
+        stars.classList.add('fade-out');
+        body.classList.add('page-fade');
+
+        // Redirect after fade-out animation
+        setTimeout(() => {
+          document.getElementById("nextPage").click();
+        }, 800);
+      } else {
+        document.getElementById("errorMsg").style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>

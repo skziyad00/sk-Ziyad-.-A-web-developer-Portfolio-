@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>--| HTML |--</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Background Image */
+.bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Gradient Text */
+.gradient-text {
+  font-weight: bold;
+  background: linear-gradient(90deg, #440587, #0a3784, #1d3d75, #0a3784, #321885, #0a3784);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+/* H1 Container */
+.h1e {
+  border: 4px double rgb(19, 51, 88);
+  width: 580px;
+  margin: 24px auto;
+  padding: 15px 16px;
+  text-align: center;
+  background-color: rgba(20, 71, 131, 0.352);
+  backdrop-filter: blur(2px);
+  box-shadow: 0 0 40px rgba(15, 15, 15, 0.4);
+  border-radius: 15px;
+}
+
+/* H4 Container */
+h4 {
+  border: 2px solid rgb(19, 51, 88);
+  background-color: rgba(20, 71, 131, 0.352);
+  z-index: 1;
+  backdrop-filter: blur(1px);
+  box-shadow: 0 0 40px rgba(15, 15, 15, 0.4);
+  width: 410px;
+  margin: 20px 0 20px 20px; 
+  padding: 10px;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* Right aligned H4 */
+.h4e {
+  margin-left: auto;
+  margin-right: 20px;
+}
+
+/* List */
+ol {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+li {
+  border: 2px rgb(5, 15, 94) solid;
+  border-radius: 7px;
+  width: 600px;
+  height: 40px;
+  margin: 10px;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  background-color: rgba(4, 46, 108, 0.199);
+  backdrop-filter: blur(2px);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.555);
+  padding: 6px;
+}
+
+/* LI positioning: left, center, right */
+ol li:nth-child(1) {
+  margin-left: 20px;
+  margin-right: auto;
+}
+ol li:nth-child(2) {
+  margin-left: auto;
+  margin-right: auto;
+}
+ol li:nth-child(3) {
+  margin-left: auto;
+  margin-right: 20px;
+}
+ol li:nth-child(4) {
+  margin-left: 20px;
+  margin-right: auto;
+}
+ol li:nth-child(5) {
+  margin-left: auto;
+  margin-right: auto;
+}
+ol li:nth-child(6) {
+  margin-left: auto;
+  margin-right: 20px;
+}
+
+/* Buttons */
+.btn-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-center {
+  border: 2px double rgb(5, 57, 100);
+  background-color: rgba(16, 67, 148, 0.4);
+  color: rgb(4, 19, 73);
+  padding: 6px 14px;
+  min-width: 90px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.btn-center:hover {
+  background-color: rgba(12, 29, 98, 0.5);
+  transform: scale(1.05);
+}
+
+.ehr {
+  border: none;
+  height: 4px;
+  background: linear-gradient(to right, #2405ac, #535ebb, #021141);
+  border-radius: 2px;
+  margin: 30px 0;
+}
+</style>
+</head>
+
+<body>
+
+<img src="https://iili.io/f1yvimb.md.webp" class="bg">
+
+<h1 class="h1e">
+  <span class="gradient-text">HTML (HyperText Markup Language)</span>
+</h1>
+
+<h4>
+  <span class="gradient-text">In this page you learn about HTML</span>
+</h4>
+
+<ol>
+  <li class="gradient-text">HTML defines the structure of web pages.</li>
+  <li class="gradient-text">HTML is the backbone of every website.</li>
+  <li class="gradient-text">You can add images using &lt;img&gt; tag.</li>
+  <li class="gradient-text">You can create lists using &lt;ul&gt; or &lt;ol&gt; tags.</li>
+  <li class="gradient-text">Forms are created with &lt;form&gt;, &lt;input&gt; and &lt;button&gt; tags.</li>
+</ol>
+
+<h4 class="h4e">
+  <span class="gradient-text">You can practice HTML in <a href="https://codepen.io/">CodePen</a></span>
+</h4>
+
+<h4>
+  <span class="gradient-text">You can also learn from <a href="https://www.w3schools.com">W3Schools.com</a></span>
+</h4>
+
+<div class="btn-wrapper">
+  <a href="m4.html" class="btn-center">Next</a>
+  <a href="m2.html" class="btn-center">Back</a>
+</div>
+
+<hr class="ehr">
+
+</body>
+</html>

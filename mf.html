@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-image: url('https://iili.io/f1yvimb.md.webp');
+      background-size: cover;
+      filter: blur(2px) brightness(0.8);
+      z-index: -1;
+    }
+
+    .gradient-text {
+      font-weight: bold;
+      background: linear-gradient(90deg, #440587, #0a3784, #1d3d75, #0a3784, #321885, #0a3784);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+
+    h1 {
+      border: 4px double rgb(19, 51, 88);
+      width: 580px;
+      margin: 24px auto;
+      padding: 15px 16px;
+      text-align: center;
+      background-color: rgba(20, 71, 131, 0.352);
+      backdrop-filter: blur(1px);
+      box-shadow: 0 0 40px rgba(15, 15, 15, 0.4);
+      border-radius: 15px;
+    }
+
+    .footer-box {
+      background-color: rgba(20, 71, 131, 0.352);
+      border-top: 4px double #134663;
+      padding: 30px;
+      text-align: center;
+      backdrop-filter: blur(2px);
+      border-radius: 15px;
+      margin-top: auto;
+      box-shadow: 0 0 40px rgba(15, 15, 15, 0.4);
+    }
+
+    .dev-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .dev-card {
+      border: 2px solid rgb(19, 51, 88);
+      background-color: rgba(20, 71, 131, 0.352);
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 40px rgba(15, 15, 15, 0.4);
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    button {
+      border: 2px double rgb(5, 57, 100);
+      background: linear-gradient(to right, #440587, #0a3784, #1d3d75, #0a3784, #321885, #0a3784);
+      color: white;
+      padding: 10px 25px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      margin-top: 20px; /* Add gap from developer card */
+      text-decoration: none;
+      display: inline-block;
+    }
+    button:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+    .dev-img {
+      height: 110px;
+      width: 110px;
+      border-radius: 50%;
+      border: 4px double #fff;
+      object-fit: cover;
+      box-shadow: 0 0 26px #5b5b5b;
+    }
+
+    .dev-text h3 {
+      margin: 0;
+      color: #fff;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .dev-text p {
+      margin: 3px 0;
+      color: #ccc;
+      font-size: 16px;
+    }
+
+    .footer-note {
+      color: #908f8f;
+      margin-top: 20px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.2em; padding: 8%; }
+      .dev-container { flex-direction: column; text-align: center; }
+      .dev-img { height: 90px; width: 90px; }
+      button { width: 80%; margin-top: 15px; }
+      .dev-card { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1 class="gradient-text">Thank's for visiting us!</h1>
+
+  <footer class="footer-box">
+    <div class="dev-container">
+      <div class="dev-card">
+        <img src="https://iili.io/fIukLnS.md.jpg" class="dev-img">
+        <div class="dev-text">
+          <h3>Sk Ziyad</h3>
+          <p>Age: 13</p>
+          <p>Developer of this Website</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="index.html"><button>Home</button></a>
+
+    <p class="footer-note">© 2025 | Designed & Developed by Sk Ziyad</p>
+  </footer>
+
+</body>
+</html>

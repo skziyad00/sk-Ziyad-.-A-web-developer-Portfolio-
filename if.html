@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Background image */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: url('https://iili.io/flJn1YG.md.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: blur(2px) brightness(0.8);
+      z-index: -1;
+    }
+
+    h1 {
+      border: 3px dashed #333;
+      font-style: italic;
+      padding: 9%;
+      color: #111;
+      text-align: center;
+      margin: 20px;
+      background: #8c8a8ab3;
+      border-radius: 10px;
+    }
+
+    /* FOOTER */
+    .footer-box {
+      background: linear-gradient(180deg, #444, #111);
+      border-top: 4px double #888;
+      padding: 30px;
+      text-align: center;
+      backdrop-filter: blur(3px);
+      border-radius: 15px 15px 0 0;
+      margin-top: auto;
+    }
+
+    .dev-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .dev-img {
+      height: 110px;
+      width: 110px;
+      border-radius: 50%;
+      border: 4px double #fff;
+      object-fit: cover;
+      box-shadow: 0 0 26px #999;
+    }
+
+    .dev-text h3 {
+      margin: 0;
+      color: #fff;
+      font-size: 24px;
+    }
+
+    .dev-text p {
+      margin: 3px 0;
+      color: #ccc;
+      font-size: 16px;
+    }
+
+    .footer-note {
+      color: #bbb;
+      margin-top: 20px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    /* BUTTON */
+    .btn {
+      margin: 30px auto;
+      background: linear-gradient(135deg, #6f6f6f, #2f2f2f);
+      border: 2px solid #999;
+      border-radius: 30px;
+      padding: 14px 36px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      transition: all 0.3s ease;
+      display: block;
+    }
+
+    .btn a {
+      text-decoration: none;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, #9a9a9a, #444);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Thank's for visiting us!</h1>
+
+  <button class="btn">
+    <a href="index.html">HOME</a>
+  </button>
+
+  <footer class="footer-box">
+    <div class="dev-container">
+      <img src="https://iili.io/fIukLnS.md.jpg" class="dev-img" alt="Developer">
+
+      <div class="dev-text">
+        <h3>Sk Ziyad</h3>
+        <p>Age: 13</p>
+        <p>Developer of this Website</p>
+      </div>
+    </div>
+
+    <p class="footer-note">© 2025 | Designed & Developed by Sk Ziyad</p>
+  </footer>
+
+</body>
+</html>

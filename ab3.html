@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>--| Section 1 |--</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      border: 4px rgb(55, 53, 53) double;
+      background-color: rgba(122, 109, 110, 0.2);
+      margin: 30px 20px;
+      width: 650px;
+      padding: 14px;
+      text-align: center;
+      color: rgb(6, 15, 48);
+    }
+
+    h2 {
+      border: 2px rgb(55, 53, 53) solid;
+      border-radius: 7px;
+      width: 400px;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(122, 109, 110, 0.2);
+      text-align: center;
+      display: flex;
+      justify-content: center;
+    }
+
+    .left   { display: flex; justify-content: flex-start; }
+    .center { display: flex; justify-content: center; }
+    .right  { display: flex; justify-content: flex-end; }
+     h3 {
+      border: 2px rgb(55, 53, 53) dashed; 
+      background-color: rgba(122, 109, 110, 0.2);
+      width: 430px;
+      padding: 6px;
+      border-radius: 5px;
+      margin-left: 9px;
+    }
+    
+    h4 {
+      border: 2px rgb(55, 53, 53) dashed; 
+      background-color: rgba(122, 109, 110, 0.2);
+      width: 120px;
+      padding: 6px;
+      border-radius: 5px;
+      margin-left: 9px;
+    }
+
+    ol {
+      list-style-type: none;   /* removes numbers */
+      padding-left: 0;
+      margin: 0;
+    }
+
+
+    .ehr {
+      border: none;
+      height: 4px;
+      background: linear-gradient(to right, #333, #999, #333);
+      border-radius: 2px;
+      margin: 30px 0;
+    }
+
+    /* unified button container */
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px; /* space between buttons */
+      margin-top: 20px;
+    }
+
+    .border-word {
+  border: 2px solid black;   /* thickness, style, color */
+  padding: 2px 6px;          /* space inside border */
+  border-radius: 4px;        /* rounded corners (optional) */
+  background-color: #f0f0f0; /* optional background */
+}
+
+
+    /* button style */
+    .btn-center {
+      border: 2px double rgb(55, 53, 53);
+      background-color: rgba(122, 109, 110, 0.3);
+      color: rgb(6, 15, 48);
+
+      padding: 6px 14px;
+      min-width: 90px;
+
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+
+      border-radius: 6px;
+      text-decoration: none; /* remove link underline */
+       transition: all 0.25s ease;
+    }
+
+    .btn-center:hover {
+      background-color: rgba(122, 109, 110, 0.5);
+      transform: scale(1.05);
+    }
+
+    .outlined {
+  color: rgb(214, 205, 205);                     /* fill color of the text */
+  -webkit-text-stroke: 1.3px black;   /* thickness + color of the outline */
+  font-size: 25px;                  /* make it big to see clearly */
+}
+ table{
+    border: 4px double rgb(89, 83, 83);
+    color: rgb(32, 31, 31);
+ }
+ th, td{
+    padding: 4px; 
+    background-color: rgba(122, 109, 110, 0.3);
+    border: 1.3px solid  rgb(49, 47, 47);
+ }
+
+ .stroked {
+  color: white;                     /* fill color */
+  -webkit-text-stroke: 2px black; 
+   border: 3px rgb(89, 85, 85) solid;
+   padding: 3px;
+ }
+  </style>
+</head>
+<body>
+  <img src="https://iili.io/flJn1YG.md.jpg"
+       style="position: fixed; top: 0; left: 0; height: 100%; width: 100%;
+              z-index: -1; filter: blur(1px);">
+     <h2>
+        Section 1:  <span class="outlined"> BMW </span>
+     </h2>
+       <br>  <center>
+         <table>
+            <caption>
+             <h5> <span class="outlined"> <u> BMW </u> </span> </h5>
+            </caption>
+           <tr>
+            <th> No; </th> <th> Modle </th> <th> Engin </th>
+             <th> Top-speed </th> <th> Power </th> <th> Price </th>
+           </tr>
+           
+           <tr>
+            <td> <center> <b> 1 </b> </center> </td>
+            <td> <center> <b> BMW <i> m</i>2 </b> </center> </td>
+             <td> <center> <b> S58 </b> </center> </td>
+             <TD> <CENTER> <b> 250km/h (155mph)</b></CENTER></TD>
+             <td> <center> <b> 453(hp)</b> </center> </td>
+             <td> <center> <b> 1.03cr </b> </center> </td>
+           </tr>
+
+           <tr>
+            <td> <center> <b> 2 </b> </center> </td>
+            <td> <center> <b> BMW <i> m</i>3 </b> </center> </td>
+             <td> <center> <b> S58 </b> </center> </td>
+             <TD> <CENTER> <b> 265km/h (165mph)</b></CENTER></TD>
+             <td> <center> <b> 523(hp)</b> </center> </td>
+             <td> <center> <b> 1.40cr </b> </center> </td>
+           </tr>
+
+           <tr>
+            <td> <center> <b> 3 </b> </center> </td>
+            <td> <center> <b> Z4 Roadster </b> </center> </td>
+             <td> <center> <b> B58 </b> </center> </td>
+             <TD> <CENTER> <b> 250km/h (155mph)</b></CENTER></TD>
+             <td> <center> <b> 382(hp)</b> </center> </td>
+             <td> <center> <b> 1.10cr </b> </center> </td>
+           </tr>
+
+            <tr>
+            <td> <center> <b> 4 </b> </center> </td>
+            <td> <center> <b> BMW X6 M </b> </center> </td>
+             <td> <center> <b> s63(electric) </b> </center> </td>
+             <TD> <CENTER> <b> 260km/h (153mph)</b></CENTER></TD>
+             <td> <center> <b> 617(hp)</b> </center> </td>
+             <td> <center> <b> 2.3cr </b> </center> </td>
+           </tr>
+        </table>
+          </center>
+            <br>
+            <hr class="ehr">
+             <br>
+               <h2>
+                 <center>
+                     Now some point's about all above:
+                 </center>
+               </h2>
+               <caption>
+                 <center>
+                    <span class="stroked">BMW <i> m</i>2 </span>
+                 </center>
+               </caption>
+            <ul type="disk">
+              <li>
+               Powered by the S58 3.0‑liter twin‑turbo inline‑six.
+               </li>
+               <li>
+                   Mileage: ~8–10 km/l in city, ~12–14 km/l on highways.
+               </li>
+               <li>
+                 - 0–100 km/h in about 4.1 seconds (manual slightly slower, automatic quicker)
+               </li>
+            </ul>
+                <br>
+              <caption>
+   <center>
+      <span class="stroked">BMW <i> m</i>3 </span>
+   </center>
+</caption>
+<ul type="disk">
+  <li>
+   Powered by the S58 3.0‑liter twin‑turbo inline‑six.
+  </li>
+  <li>
+   Mileage: ~7–9 km/l in city, ~10–12 km/l on highways.
+  </li>
+  <li>
+   - 0–100 km/h in about 3.8 seconds (Competition xDrive variant).
+  </li>
+</ul>
+    <br>
+    <caption>
+   <center>
+      <span class="stroked">BMW <i> Z4</i> Roadster </span>
+   </center>
+</caption>
+<ul type="disk">
+  <li>
+   Powered by the B58 3.0‑liter turbocharged inline‑six (M40i variant).
+  </li>
+  <li>
+   Mileage: ~8–9 km/l in city, ~10–12 km/l on highways.
+  </li>
+  <li>
+   - 0–100 km/h in about 4.5 seconds.
+  </li>
+</ul>
+  <br>
+    <caption>
+   <center>
+      <span class="stroked">BMW <i> X6</i> M Competition </span>
+   </center>
+</caption>
+<ul type="disk">
+  <li>
+   Powered by the S63 4.4‑liter twin‑turbo V8 mild‑hybrid engine.
+  </li>
+  <li>
+   Mileage: ~5.5–7.5 km/l depending on driving conditions.
+  </li>
+  <li>
+   - 0–100 km/h in about 3.8 seconds.
+  </li>
+</ul>
+  <br>
+    <hr class="ehr">
+     <br>
+        </body>
+           <footer>
+  <div class="btn-container">
+    <a href="ab4.html" class="btn-center">Next</a>
+    <a href="ab2.html" class="btn-center">Back</a>
+  </div>
+</footer>
+          </html>
